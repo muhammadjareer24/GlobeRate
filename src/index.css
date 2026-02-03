@@ -1,0 +1,65 @@
+@import 'tailwindcss';
+
+/* [data-theme='light'] {
+  --p: #fff;
+  --pc: #0d1a3b;
+  --s: #edeaf4;
+  --sc: #0d1a3b;
+  --tc: #6b7c93;
+  --a: #5565e8;
+  --n: #0d1a3b;
+
+  --b: #dfdcdc;
+  --marquee: #dbe3f7;
+}
+
+[data-theme='dark'] {
+  --p: #011627;
+  --pc: #607b96;
+  --s: #011221;
+  --sc: #5565e8;
+  --tc: #99a1af;
+  --a: #18f2e5;
+  --n: #fff;
+
+  --b: #1e2d3d;
+  --marquee: #062b48;
+}
+
+[data-theme='aqua'] {
+  --p: #345da7;
+  --pc: #d4deef;
+
+  --s: #130b43;
+  --sc: #5565e8;
+  --tc: #d4deef;
+  --a: #38ccb2;
+  --n: #fff;
+  --b: #1e2d3d;
+  --marquee: #062b48;
+}
+
+[data-theme='retro'] {
+  --p: #fff3e0;
+  --pc: #6d4c41;
+  --s: #e4d8b4;
+  --sc: #5d4037;
+  --tc: #8c6b5e;
+  --a: #f35248;
+  --n: #6d4c41;
+
+  --b: #ffe0b2;
+  --marquee: #ffcc80;
+}
+
+@theme {
+  --color-primary: var(--p);
+  --color-primary-content: var(--pc);
+  --color-secondary: var(--s);
+  --color-secondary-content: var(--sc);
+  --color-tertiary-content: var(--tc);
+  --color-accent: var(--a);
+  --color-neutral: var(--n);
+  --color-border: var(--b);
+  --color-marquee: var(--marquee);
+} */
